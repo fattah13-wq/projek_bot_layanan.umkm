@@ -1,0 +1,169 @@
+{
+    "next_id": 5,
+    "barang": [
+        {
+            "id": 1,
+            "nama": "Setelan Dewasa",
+            "kategori": "Setelan Dewasa",
+            "harga": 0,
+            "ukuran": "",
+            "warna": [
+                {
+                    "nama": "Hitam",
+                    "stok": 0
+                },
+                {
+                    "nama": "Krem",
+                    "stok": 0
+                },
+                {
+                    "nama": "Sage",
+                    "stok": 0
+                },
+                {
+                    "nama": "Dusty Pink",
+                    "stok": 0
+                },
+                {
+                    "nama": "Lilac",
+                    "stok": 0
+                },
+                {
+                    "nama": "Army",
+                    "stok": 0
+                },
+                {
+                    "nama": "Blue Sky",
+                    "stok": 0
+                },
+                {
+                    "nama": "Burgundy",
+                    "stok": 0
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "nama": "Ponco",
+            "kategori": "Ponco",
+            "harga": 0,
+            "ukuran": "",
+            "warna": [
+                {
+                    "nama": "Hitam",
+                    "stok": 0
+                },
+                {
+                    "nama": "Krem",
+                    "stok": 0
+                },
+                {
+                    "nama": "Sage",
+                    "stok": 0
+                },
+                {
+                    "nama": "Dusty Pink",
+                    "stok": 0
+                },
+                {
+                    "nama": "Lilac",
+                    "stok": 0
+                },
+                {
+                    "nama": "Army",
+                    "stok": 0
+                },
+                {
+                    "nama": "Blue Sky",
+                    "stok": 0
+                },
+                {
+                    "nama": "Burgundy",
+                    "stok": 0
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "nama": "Setelan Anak",
+            "kategori": "Setelan Anak",
+            "harga": 0,
+            "ukuran": "",
+            "warna": [
+                {
+                    "nama": "Hitam",
+                    "stok": 0
+                },
+                {
+                    "nama": "Krem",
+                    "stok": 0
+                },
+                {
+                    "nama": "Sage",
+                    "stok": 0
+                },
+                {
+                    "nama": "Dusty Pink",
+                    "stok": 0
+                },
+                {
+                    "nama": "Lilac",
+                    "stok": 0
+                },
+                {
+                    "nama": "Army",
+                    "stok": 0
+                },
+                {
+                    "nama": "Blue Sky",
+                    "stok": 0
+                },
+                {
+                    "nama": "Burgundy",
+                    "stok": 0
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "nama": "Ponco Celana Anak",
+            "kategori": "Ponco Celana Anak",
+            "harga": 0,
+            "ukuran": "",
+            "warna": [
+                {
+                    "nama": "Hitam",
+                    "stok": 0
+                },
+                {
+                    "nama": "Krem",
+                    "stok": 0
+                },
+                {
+                    "nama": "Sage",
+                    "stok": 0
+                },
+                {
+                    "nama": "Dusty Pink",
+                    "stok": 0
+                },
+                {
+                    "nama": "Lilac",
+                    "stok": 0
+                },
+                {
+                    "nama": "Army",
+                    "stok": 0
+                },
+                {
+                    "nama": "Blue Sky",
+                    "stok": 0
+                },
+                {
+                    "nama": "Burgundy",
+                    "stok": 0
+                }
+            ]
+        }
+    ]
+}
