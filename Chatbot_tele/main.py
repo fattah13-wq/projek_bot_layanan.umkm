@@ -665,8 +665,8 @@ def hubungi_admin(message):
         "Jika membutuhkan bantuan lebih lanjut, "
         "silakan hubungi admin kami melalui:\n\n"
         "WhatsApp: +62 856-xxxx-xxxx\n"
-        "Email: admin@mantolku.com\n\n"
-        "Tele admin : @mantolku_Bizzar\n"
+        "Email: admin@mantolku.com\n"
+        "Tele admin : @mantolku_Bizzar\n\n"
         "Terima kasih telah menghubungi kami."
     )
 
