@@ -1,0 +1,6 @@
+# File konfigurasi rahasia
+.env
+
+# File sementara Python
+__pycache__/
+*.pyc
