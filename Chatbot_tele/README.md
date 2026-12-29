@@ -1,3 +1,0 @@
-﻿# projek_bot_layanan.umkm
-*ini punya fattah*
-edit ajaa
