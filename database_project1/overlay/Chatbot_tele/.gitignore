@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Runtime SQLite database and transient files
+Data/umkm.db
+Data/umkm.db-shm
+Data/umkm.db-wal
+Data/*.tmp
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
